@@ -1,0 +1,6 @@
+2026-12-30 10:34:14,827 - INFO - Starting backup: f:\TwoBars\eng\Programming\python\files\test
+2026-12-30 10:34:14,885 - INFO - Backup completed: f:\TwoBars\eng\Programming\python\files\test_backups\test_1.zip
+2026-12-30 10:34:14,885 - INFO - Backup report: {'backup_file': 'f:\\TwoBars\\eng\\Programming\\python\\files\\test_backups\\test_1.zip', 'files_backed_up': 3, 'files_skipped': 0, 'total_size_bytes': 1270783, 'version': 1, 'status': 'SUCCESS'}
+2026-12-30 10:34:31,509 - INFO - Starting backup: f:\TwoBars\eng\Programming\python\files\test
+2026-12-30 10:34:31,561 - INFO - Backup completed: f:\TwoBars\eng\Programming\python\files\test_backups\test_2.zip
+2026-12-30 10:34:31,561 - INFO - Backup report: {'backup_file': 'f:\\TwoBars\\eng\\Programming\\python\\files\\test_backups\\test_2.zip', 'files_backed_up': 3, 'files_skipped': 0, 'total_size_bytes': 1270783, 'version': 2, 'status': 'SUCCESS'}
